@@ -5,6 +5,7 @@ draft: false
 toc: true
 headercolor: "teal-background"
 onderwerp: Scratch
+banner: "images/example-1.png"
 ---
 
 We gaan kunst maken met Scratch.
